@@ -1,19 +1,49 @@
 \section{先行研究}
 
-Kaufmannらによる先行研究で、多腕バンディット問題での最適腕識別に必要な平均ラウンド数に
-関する下界が示された。
-さらに下界を漸近的に達成するアルゴリズム(D-Tracking)が提案された。
-%Track and Stop という名前を出すべき？
+Kaufmannらによる先行研究で、多腕バンディット問題での最適腕識別に必要な平均ラウンド数(Sample Complexity)に
+関するつぎのような漸近下界が示された。
+\[
+\liminf_{\delta \to 0^+}
+\frac{\mathbb{E}_\mu[\tau_\delta]}{\ln(1/\delta)}
+\geq T^*(\mu).
+\]
+ただし、
 
-D-Trackingは主に３つの要素で構成されている。
+
+\[
+T^*(\mu)^{-1}
+\coloneqq
+\max_{w \in \Sigma_K}
+\inf_{\lambda \in \text{Alt}(\mu)}
+\sum_{i \in [K]} w_i\,d(\mu_i,\lambda_i).
+\]
+
+\[
+\text{Alt}(\mu) := \left\{
+  \lambda \in \mathcal{S} : i^*(\lambda) \neq i^*(\mathcal{S})
+\right\}
+\]
+
+\[
+  \Sigma_K := {w \in \mathcal{R}_K^+ : w_1 + w_2 + \dots +w_K = 1}
+\]
+
+
+さらにこの下界を漸近的に達成するTrack and Stop(TaS)アルゴリズムが提案された。
+
 \begin{itemize}
   \item サンプリング規則
+  
+  各ラウンドtにおいて、どの腕を選択するかを決定する
   \item 停止規則
+  
+  各ラウンドtにおいて、現ラウンドでサンプリングを終了してよいかどうかを判断する
   \item 決定規則
+  
+  サンプリングが終了した後に、最良腕を決定する
 \end{itemize}
 
 この３つを適切に定義することで、平均ラウンド数の下界を漸近的に達成できるものとなっている。
 
-また、行木らの研究でD-trackingにおけるサンプリング規則を変更したもののを、モンテカルロ木探索に
-適用した場合に性能の向上が見られた。本研究では、多腕バンディット問題において
-このサンプリング規則の変更によるアルゴリズムの性質、および性能の向上を検討する。
+TaSにおいて、サンプリング規則に関してD-Trackingというものが元のKaufmannらによって提案されていた。
+D-trackingに関して、行木先輩らによって
