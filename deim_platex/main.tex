@@ -1,0 +1,93 @@
+\documentclass{deimj}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{hyperref}
+\usepackage{comment}
+\usepackage{amsmath, amssymb}
+% 必要に応じてパッケージを導入して下さい。
+%\usepackage[dvipdfm]{graphicx}
+%\usepackage{latexsym}
+%\usepackage{txfonts}
+%\usepackage[fleqn]{amsmath}
+%\usepackage[psamsfonts]{amssymb}
+%\usepackage[deluxe]{otf}
+
+% 印刷位置調整 %
+% 必要に応じて値を変更してください．
+\hoffset -10mm % <-- 左に 10mm 移動
+\voffset -10mm % <-- 上に 10mm 移動
+
+\newcommand{\AmSLaTeX}{%
+ $\mathcal A$\lower.4ex\hbox{$\!\mathcal M\!$}$\mathcal S$-\LaTeX}
+\newcommand{\PS}{{\scshape Post\-Script}}
+\def\BibTeX{{\rmfamily B\kern-.05em{\scshape i\kern-.025em b}\kern-.08em
+ T\kern-.1667em\lower.7ex\hbox{E}\kern-.125em X}}
+
+\jtitle{推定最適選択割合に比率で追従する最良腕識別アルゴリズム}
+% \jsubtitle{サブタイトル} % サブタイトルを付けたいときはこの行の先頭の % を取る
+\authorlist{%
+ \authorentry[yamagishi.keidai.b3@elms.hokudai.ac.jp]{山岸 景大}{keidai Yamagishi}{UnivN}% 
+ \authorentry[atsu@ist.hokudai.ac.jp]{中村 篤祥}{Atsuyoshi Nakamura}{Mlab}% 
+ }
+\affiliate[UnivN]{北海道大学工学部情報エレクトロニクス学科\hskip1zw
+  〒060 -- 0808 北海道札幌市北区}
+ {School of Engineering， Hokkaido University，
+  Kitaku, Sapporoshi, Hokkaido 060 -- 0808, Japan}
+\affiliate[Mlab]{北海道大学大学院情報科学研究院\hskip1zw
+  〒060 -- 0808 北海道札幌市北区}
+ {}
+
+% 同一組織で，複数のメールアドレスのドメインがある場合，
+% ダガーがずれてしまう。
+% その場合，以下のコメントアウトを解除すると，
+% 自由にダガーを設定可能であることが分かる。
+% \MailAddress{$\dagger$ nishinosono@steng.n-univ.ac.jp，
+% \{saikawa，kunieda\}@eng.n-univ.ac.jp，
+% $\dagger\dagger$magata@magata-lab.co.jp
+% }
+
+\begin{document}
+\pagestyle{empty}
+
+\begin{jabstract}
+    多腕バンディット問題における最良腕識別は，複数の選択肢から期待報酬が最大となる腕を，
+限られた観測回数で高い信頼度をもって特定する問題である。固定信頼度を用いた最良腕識別では，
+推定期待報酬から導出される最適選択割合に追従するように腕を選ぶ方策が用いられる。
+最適選択割合に追従する方法として，
+目標選択回数と実際の選択回数との差を用いるD-Tracking法がよく用いられるが，
+最近，比を用いるRD-Tracking法がモンテカルロ木探索において提案された。
+本研究では，
+一般の多腕バンディット問題におけるRD-Tracking法の性質を理論的に検討するとともに，
+数値実験を通じて従来のD-Trackingと比較し，
+最良腕識別に必要なサンプル数の削減可能性を評価する。
+
+\end{jabstract}
+
+\begin{jkeyword}
+多腕バンディット， 最良腕識別
+\end{jkeyword}
+
+\maketitle
+
+\input{Introduction.tex}
+
+\input{related_work.tex}
+
+\input{Problem_settings.tex}
+
+\input{proposed_algorithm.tex}
+
+\input{experiments.tex}
+
+\input{conclusion.tex}
+
+\input{Acknowledgement.tex}
+
+\input{references.tex}
+
+
+
+
+
+\end{document}
