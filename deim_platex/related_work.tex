@@ -10,23 +10,43 @@ kaufmannらによる先行研究で、多腕バンディット問題での最適
 ただし、
 
 
-\[
+
+\begin{align} \label{T_inv}
 T^*(\mu)^{-1}
 \coloneqq
 \max_{w \in \Sigma_K}
 \inf_{\lambda \in \text{Alt}(\mu)}
 \sum_{i \in [K]} w_i\,d(\mu_i,\lambda_i).
-\]
+\end{align}
+  式(\ref{T_inv})で用いられている関数$d(\mu_i, \lambda_i)$は、２つの分布間における
+Kullback-Leibler divergenceを表している。
+$d(\mu_i, \lambda_i) = KL(\nu_{\mu_i}, \nu_{\lambda_i})$
+  また、Alt($\mu$)は、$\mu$と最適腕が異なるモデルの集合であり、$\Sigma_K$は確率単体である。
 
 \[
 \text{Alt}(\mu) := \left\{
-  \lambda \in \mathcal{S} : i^*(\lambda) \neq i^*(\mathcal{S})
+  \lambda \in \mathcal{S} : i^*(\lambda) \neq i^*(\mu)
 \right\}
 \]
 
 \[
-  \Sigma_K := {w \in \mathcal{R}_K^+ : w_1 + w_2 + \dots +w_K = 1}
+  \Sigma_K := {w \in (0, 1)^K : w_1 + w_2 + \dots +w_K = 1}
 \]
+
+  最適化問題(\ref{T_inv})は、最良腕の異なるモデルのうち、
+真のモデルと最も識別することが困難なモデルに対する単位サンプル当たりの情報量を最大化する選択割合を
+求める問題である。
+  この最適化問題の解を最適選択割合 \(w^*(\mu)\) と呼ぶ。
+
+\[
+w^*(\mu) =
+\arg\max_{w \in \Sigma_K}
+\inf_{\lambda \in \text{Alt}(\mu)}
+\sum_{i \in [K]} w_i\,d(\mu_i,\lambda_i).
+\]
+
+したがって、期待サンプル数の下界を漸近的に達成するためには、各腕の選択割合を最適選択割合に近づけることが重要となる。
+最適化問題(\ref{T_inv})式は、最適腕が異なるモデルの中で最も識別の難しいモデルと比較した時に
 
 
 さらにこの下界を漸近的に達成するTrack and Stop(TaS)アルゴリズムが提案された。
