@@ -1,0 +1,19 @@
+# Fdb version 4
+["dvipdf"] 0 "tmp.dvi" "tmp.pdf" "tmp" 0 -1
+  "tmp.dvi" 0 -1 0 "latex"
+  (generated)
+  "tmp.pdf"
+  (rewritten before read)
+["latex"] 1797309895.7114 "tmp.tex" "tmp.dvi" "tmp" 1797309895.95035 2
+  "/etc/texmf/web2c/texmf.cnf" 1775914320.24399 475 c0e671620eb5563b2130f56340a5fde8 ""
+  "/usr/share/texlive/texmf-dist/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
+  "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
+  "/var/lib/texmf/web2c/euptex/platex.fmt" 1775922875 8148003 8610542c48f3272d0ede52247401e9bd ""
+  "deimj.cls" 0 -1 0 ""
+  "tmp.aux" 1797309895.69419 32 3985256e7290058c681f74d7a3565a19 "latex"
+  "tmp.tex" 1797309889.23442 3571 191795adbf53fc3cbd31fa8e9cbc9fc4 ""
+  (generated)
+  "tmp.aux"
+  "tmp.dvi"
+  "tmp.log"
+  (rewritten before read)
