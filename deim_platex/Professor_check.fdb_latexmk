@@ -1,0 +1,41 @@
+# Fdb version 4
+["dvipdf"] 0 "Professor_check.dvi" "Professor_check.pdf" "Professor_check" 0 -1
+  "Professor_check.dvi" 1797550659 5120 722ec590c7c972b84cbac3f47d5f8c4a "latex"
+  (generated)
+  "Professor_check.pdf"
+  (rewritten before read)
+["latex"] 1797550658.7878 "c:/Users/ddkya/senior_thesis/deim_platex/Professor_check.tex" "Professor_check.dvi" "Professor_check" 1797550659.33429 2
+  "Professor_check.aux" 1797550659 172 2b3b3e84ef6d0b91262576692a92d847 "latex"
+  "Professor_check.tex" 1797550655 152 223fd828ad3a4cc1e8de8cde8beec533 ""
+  "c:/Users/ddkya/senior_thesis/deim_platex/Professor_check.tex" 1797550655 152 223fd828ad3a4cc1e8de8cde8beec533 ""
+  "c:/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1794533190 3524 cb3e574dea2d1052e39280babc910dc8 ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcrm1000.tfm" 1794533071 1536 e07581a4bb3136ece9eeb4c3ffab8233 ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/ptex-fonts/jis/jis.tfm" 1794533884 468 53f854284f6afa6c36aaa2d1090ecc12 ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/ptex-fonts/jis/jisg.tfm" 1794533884 468 53f854284f6afa6c36aaa2d1090ecc12 ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/ptex-fonts/standard/tgoth10.tfm" 1794533884 856 7404843a5f798859944d7973a47821d5 ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/ptex-fonts/standard/tmin10.tfm" 1794533884 856 39c171483fe1bb7d0e1368980c0c205b ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm" 1794532907 1328 c834bbb027764024c09d3d2bf908b5f0 ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi12.tfm" 1794532907 1524 4414a8315f39513458b80dfc63bff03a ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi6.tfm" 1794532907 1512 f21f83efb36853c0b70002322c1ab3ad ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi8.tfm" 1794532907 1520 eccf95517727cb11801f4f1aee3a21b4 ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr12.tfm" 1794532907 1288 655e228510b4c2a1abe905c368440826 ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr17.tfm" 1794532907 1292 296a67155bdbfc32aa9c636f21e91433 ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr6.tfm" 1794532907 1300 b62933e007d01cfd073f79b963c01526 ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr8.tfm" 1794532907 1292 21c1c5bfeaebccffdb478fd231a0997d ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmss12.tfm" 1794532907 1324 37b971caf729d7edd9cbb9f9b0ea76eb ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy10.tfm" 1794532907 1124 6c73e740cf17375f03eec0ee63599741 ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy6.tfm" 1794532907 1116 933a60c408fc0a863a92debe84b2d294 ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy8.tfm" 1794532907 1120 8b7d695260f3cff42e636090a8002094 ""
+  "c:/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-dvipdfmx.def" 1794533402 31838 3960b60506a73cfa3b567e6bf7cc490f ""
+  "c:/texlive/2026/texmf-dist/tex/platex/jsclasses/jsarticle.cls" 1794533364 61483 99c09982d7ae5dbc090f46822066f8da ""
+  "c:/texlive/2026/texmf-dist/tex/platex/jsclasses/jslogo.sty" 1794533364 5585 8e4615c54073c390d14154b29cee89cb ""
+  "c:/texlive/2026/texmf-dist/web2c/texmf.cnf" 1794532687 43815 bcd8835056a2dfac260166a1c9541261 ""
+  "c:/texlive/2026/texmf-var/web2c/euptex/platex.fmt" 1794534483 3675299 f536ba8ada7185647aa6cc83f3a990ba ""
+  "c:/texlive/2026/texmf.cnf" 1794534392 713 e69b156964470283e0530f5060668171 ""
+  "related_work.tex" 1797550170 3032 2d72873450455ed1ea8f6a86a0fbf1d4 ""
+  (generated)
+  "Professor_check.aux"
+  "Professor_check.dvi"
+  "Professor_check.fls"
+  "Professor_check.log"
+  (rewritten before read)
