@@ -1,26 +1,55 @@
+\begin{comment}
+   Track-and-Stopには概要にとどめる？
+   D-trackingと、RD-Trackingの違いを明確に
+   アルゴリズムの保証は書く？
+\end{comment}
 \section{アルゴリズム}
 
-\begin{itemize}
-  \item Track-and-Stopには概要にとどめる？
-  \item D-trackingと、RD-Trackingの違いを明確に
-  \item アルゴリズムの保証は書く？
-\end{itemize}
-\begin{comment}
-本研究で用いるアルゴリズムは、kaufmannら、行木先輩らの先行研究に準拠しているため、詳細は
-そちらの論文を参照されたい。
 
-アルゴリズムは次の３つの要素から構成されている。
-
-\begin{itemize}
-  \item サンプリング規則
-  \item 停止規則
-  \item 決定規則
-\end{itemize}
-
-
+  本研究で用いるTrack and Stopアルゴリズム、RD-Trackingは、kaufmannら、行木先輩らの先行研究に準拠している
+  ため、詳細はそちらの論文を参照されたい。
+  アルゴリズムはサンプリング規則、停止規則、決定規則の３つの要素から構成されている。
   まず決定規則について、この規則ではアルゴリズム終了時の最終的な予測最良腕を決定するための規則である。
 本研究では、単純に、サンプリング終了時に最も標本平均が高いものを予測最良腕として決定する規則となっている。
-  次に停止規則について、こちらはアルゴリズムを各ラウンドで終了してもよいかどうかを決定するための
+  サンプリング規則であるRD-Trackingとは、kaufmannらによって提案されたD-trackingを改変したものである。
+  D-tracking(式.\ref{d-tracking}), RD-Tracking(式.\ref{rd-tracking})はそれぞれ
+次のように定義される。
+
+\[U_t = \{i : N_i(t) < \sqrt{t} - K/2\}\]
+
+\textbf{D-Tracking}
+\begin{align} \label{d-tracking}
+i(t+1) \in
+\begin{cases}
+  \displaystyle
+  \underset{i \in U_t}{\arg\min} N_i(t)
+  \quad \text{if } U_t \neq \emptyset
+  &\text{(forced exploration)}, \\[10pt]
+  \displaystyle
+  \underset{1 \le i \le K}{\arg\max}
+  \left\{t w_i^*(\hat{\mu}(t)) - N_i(t)\right\}
+  & \quad \text{(direct tracking)}.
+\end{cases}\\
+\end{align}
+
+\textbf{RD-Tracking}
+\begin{align} \label{rd-tracking}
+i(t+1) \in
+\begin{cases}
+  \displaystyle
+  \underset{i \in U_t}{\arg\min} N_i(t)
+  \quad \text{if } U_t \neq \emptyset
+  &\text{(forced exploration)}, \\[10pt]
+  \displaystyle
+  \underset{1 \le i \le K}{\arg\max}
+  \left\{t w_i^*(\hat{\mu}(t)) \; / \; N_i(t)\right\}
+  & \quad \text{(direct tracking)}.
+\end{cases}
+\end{align}
+
+
+
+  最後に停止規則について、こちらはアルゴリズムを各ラウンドで終了してもよいかどうかを決定するための
 規則となっている。固定信頼度$\delta$を用いた固定信頼度での最良腕識別を考えているため、終了時刻を$\tau_\delta$
 としたときに、$
 \mathbb{P}
@@ -30,14 +59,24 @@
 \le
 \delta
 $
+という性質($\delta-$corrct)を満たす必要がある。
+
+{\color{red} \textbf{停止規則についての説明}}
 
 
-\end{comment}
-
-
-
-
-
+\begin{algorithm}[H]
+  \caption{Algorithm}
+  \label{alg:sample}
+  \begin{algorithmic}[1]
+    \Statex \textbf{Initialization:} Play every arm once
+    \State $t \gets K$
+    \While{Stopping criterion is not satisfied}
+      \State $t \gets t + 1$
+      \State $i(t) \gets \Call{SamplingRule}{}$
+    \EndWhile
+    \State \Call{DecisionRule}{}
+  \end{algorithmic}
+\end{algorithm}
 
 
 
